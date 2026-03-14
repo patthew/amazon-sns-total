@@ -1,0 +1,12 @@
+/* injected.css — Subscribe & Save Total badge */
+
+.sns-ext-total-badge {
+  display: block;
+  margin-top: 6px;
+  font-family: "Amazon Ember", Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #B12704;   /* Amazon price red */
+  letter-spacing: -0.3px;
+  line-height: 1.2;
+}
